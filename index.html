@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Где актив?!</title>
+  <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=msHZL7q52evRpW6fJyUWUqNmwpCPu0kRDfL1LkDULU8WPzV0yS6sOWbye09JiCYG-ZmO6cFmdv-r8-evOG4QxxuAh-WRCrPZR1jg3c4pSf2PehYR6Wp0Z-pq9teiPY5vjaFP23k-v_yCmojFHOxoeNUmxCBTQyWSwTxEvIICZHdYU0ukK4c1VJgBu6s2NEPYFvaN16eAHsnfiYEj0MUoxYC_dMSPprFEq1Uzs2pmoYymJZ66ZCwF6GiKd9QW6nUvoBbDHZNxGVgEO78cROtgxg" charset="UTF-8"></script><style>
+    :root{--bg:#0f172a;--bg2:#111827;--panel:#0b1220;--line:#334155;--text:#e5e7eb;--muted:#94a3b8;--blue:#2563eb;--green:#16a34a;--red:#dc2626;--amber:#d97706;--violet:#7c3aed;--emerald:#059669;--shadow:0 16px 40px rgba(0,0,0,.28);--r:24px}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,#020617 0%, #0f172a 45%, #1e293b 100%);color:var(--text);min-height:100vh}
+    .wrap{max-width:1280px;margin:0 auto;padding:16px}.grid-top{display:grid;grid-template-columns:1.35fr .65fr;gap:16px}.main-grid{display:grid;grid-template-columns:1.5fr .5fr;gap:20px;margin-top:20px}.side-stack{display:grid;gap:18px}
+    .card{background:rgba(15,23,42,.92);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);overflow:hidden;backdrop-filter: blur(6px)} .card-inner{padding:22px}
+    .badge{display:inline-flex;padding:8px 14px;border-radius:999px;background:var(--red);color:#fff;font-size:14px;font-weight:700;margin-bottom:12px}
+    h1{margin:0;font-size:44px;line-height:1.05} p{margin:0}.sub{margin-top:12px;color:var(--muted);font-size:17px;line-height:1.55}
+    .goal{min-width:250px;padding:16px 18px;border-radius:24px;background:#020617;border:1px solid var(--line)} .goal .mini{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)} .goal .big{margin-top:6px;font-size:19px;font-weight:800}
+    .header-row{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+    .pill{background:#0b1220;border:1px solid var(--line);border-radius:18px;padding:12px 14px;min-height:58px}.pill small{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}.pill b{font-size:16px}
+    .progress{height:12px;background:#1e293b;border-radius:999px;margin-top:14px;overflow:hidden}.progress>div{height:100%;background:linear-gradient(90deg,#2563eb,#60a5fa);width:0;transition:width .25s ease}
+    .mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.btn{border:none;cursor:pointer;border-radius:18px;padding:14px 16px;font-size:15px;font-weight:700;color:var(--text);background:#0b1220;border:1px solid var(--line);transition:.18s ease}.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+    .btn.primary{background:var(--blue);border-color:#3b82f6;color:#fff}.btn.meme{background:var(--violet);border-color:#8b5cf6;color:#fff}.btn.cfo{background:var(--emerald);border-color:#10b981;color:#fff}
+    .toolbar{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:16px}.input{height:44px;padding:0 14px;border-radius:16px;border:1px solid var(--line);background:#020617;color:var(--text);min-width:190px}
+    .photo-card{min-height:430px;display:flex;align-items:center;justify-content:center;position:relative;background:radial-gradient(circle at top, rgba(59,130,246,.18), transparent 40%),linear-gradient(135deg,#020617 0%, #0f172a 55%, #1e293b 100%)} .photo-label{position:absolute;top:22px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+    .maria-box{text-align:center;padding:28px 18px 18px;position:relative}.maria{width:230px;height:320px;position:relative;margin:0 auto 12px auto;transition:transform .28s ease, opacity .25s ease, filter .25s ease;transform-origin:center bottom}
+    .maria.idle{animation:float 2.3s ease-in-out infinite}.maria.success{animation:nod .7s ease}.maria.error{animation:tired .45s ease}.maria.alert{animation:alert .65s ease}.maria.faint{animation:faint .9s ease forwards}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}} @keyframes nod{0%{transform:translateY(0)}30%{transform:translateY(-8px) scale(1.03)}100%{transform:translateY(0)}} @keyframes tired{0%{opacity:1}50%{opacity:.72;transform:translateY(4px)}100%{opacity:1;transform:translateY(0)}} @keyframes alert{0%{transform:scale(1)}35%{transform:scale(1.05) rotate(1deg)}100%{transform:scale(1)}} @keyframes faint{0%{transform:rotate(0) translateY(0);opacity:1}100%{transform:rotate(75deg) translateY(42px);opacity:.4}}
+    .head{position:absolute;left:50%;top:10px;transform:translateX(-50%);width:120px;height:120px;background:#f2c9a5;border-radius:50%;box-shadow:inset 0 4px 12px rgba(0,0,0,.12)} .hair-top{position:absolute;left:50%;top:0;transform:translateX(-50%);width:138px;height:52px;background:#5b4033;border-radius:42px 42px 16px 16px}
+    .hair-l{position:absolute;left:44px;top:12px;width:48px;height:112px;background:#6b4a3a;border-radius:40px}.hair-r{position:absolute;right:44px;top:12px;width:48px;height:112px;background:#6b4a3a;border-radius:40px}.fringe{position:absolute;left:50%;top:22px;transform:translateX(-50%);width:100px;height:38px;background:#7a5644;border-radius:0 0 18px 18px;opacity:.92}
+    .glass{position:absolute;top:56px;width:44px;height:22px;border:2px solid #5c4b42;border-radius:999px;background:rgba(255,255,255,.35)} .glass.l{left:60px}.glass.r{right:60px}.bridge{position:absolute;left:50%;top:65px;transform:translateX(-50%);width:18px;height:2px;background:#5c4b42}
+    .eye{position:absolute;top:64px;width:8px;height:8px;border-radius:50%;background:#3b2f2a}.eye.l{left:78px}.eye.r{right:78px}.mouth{position:absolute;left:50%;top:86px;transform:translateX(-50%);width:32px;height:8px;border-radius:999px;background:#b65f5f}
+    .maria.error .mouth{width:22px;height:12px}.maria.alert .mouth{width:10px;height:8px}.maria.faint .mouth{width:12px;height:10px}
+    .body{position:absolute;left:50%;bottom:36px;transform:translateX(-50%);width:174px;height:162px;background:#355c7d;border-radius:42px 42px 28px 28px;box-shadow:0 10px 22px rgba(0,0,0,.18)} .shirt{position:absolute;left:50%;bottom:110px;transform:translateX(-50%);width:74px;height:68px;border-radius:22px;background:#f8fafc}
+    .arm{position:absolute;bottom:56px;width:36px;height:112px;background:#355c7d;border-radius:999px}.arm.l{left:24px;transform:rotate(10deg)}.arm.r{right:24px;transform:rotate(-10deg)}
+    .cup{position:absolute;right:4px;bottom:84px;width:40px;height:46px;background:#d6d6d6;border:1px solid #9ca3af;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.12)} .cup:before{content:"";position:absolute;right:-10px;top:10px;width:14px;height:14px;border-radius:50%;border:2px solid #9ca3af}.cup:after{content:"";position:absolute;left:6px;top:6px;width:26px;height:4px;background:#8b4513}
+    .avatar-copy{max-width:320px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.6}.speech{margin-top:14px;min-height:66px;max-width:340px;margin-left:auto;margin-right:auto;border-radius:18px;border:1px solid var(--line);background:rgba(2,6,23,.75);padding:14px 16px;font-size:14px;line-height:1.55;color:#f8fafc;box-shadow:inset 0 1px 10px rgba(0,0,0,.2)}
+    .question-card .headrow{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}.level{display:inline-flex;padding:8px 12px;background:var(--blue);border-radius:999px;font-size:14px;font-weight:700;color:#fff}.counter{font-size:14px;color:var(--muted)}
+    .scenario{background:#020617;border:1px solid var(--line);border-radius:28px;padding:28px;font-size:24px;line-height:1.55;box-shadow:inset 0 1px 14px rgba(0,0,0,.3)}
+    .qwrap{margin-top:18px;border:1px solid #1f2937;background:rgba(15,23,42,.7);border-radius:28px;padding:0}.qtitle{padding:24px 24px 6px;font-size:30px;line-height:1.25;font-weight:700}.options{padding:0 18px 18px;display:grid;gap:12px}
+    .option{min-height:88px;border-radius:20px;border:2px solid var(--line);background:#020617;color:#f8fafc;text-align:left;padding:20px;cursor:pointer;transition:.18s ease;font-size:18px}.option:hover{background:#1e293b;border-color:#64748b}.option.correct{background:rgba(22,163,74,.18);border-color:#16a34a}.option.wrong{background:rgba(220,38,38,.18);border-color:#dc2626}
+    .opt-row{display:flex;gap:14px;align-items:flex-start}.letter{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#1e293b;color:#cbd5e1;font-size:13px;font-weight:700;flex:none;margin-top:1px}
+    .result{display:none;margin-top:18px;border-radius:24px;padding:22px;border:1px solid var(--line)} .result.show{display:block}.result.good{background:rgba(22,163,74,.18);border-color:#166534}.result.bad{background:rgba(220,38,38,.18);border-color:#991b1b}
+    .result .title{font-weight:800;font-size:20px;margin-bottom:8px}.result .text{color:#dbeafe;line-height:1.55}.result .flavor{margin-top:10px;font-weight:600;color:#fff}.result .actions{display:flex;justify-content:flex-end;margin-top:18px}
+    .list-title{font-size:20px;font-weight:800}.feed{display:grid;gap:10px;max-height:220px;overflow:auto;padding-right:4px}.feed-item,.rank-item{border:1px solid var(--line);background:#020617;border-radius:18px;padding:12px 14px;font-size:14px;color:#f8fafc}
+    .bonus{margin-top:12px;border:1px solid #a16207;background:rgba(217,119,6,.16);border-radius:18px;padding:12px 14px;color:#fde68a;font-size:14px;font-weight:700}.rank-item .muted{color:var(--muted);font-size:13px;margin-top:3px}
+    .final{max-width:860px;margin:0 auto}.success-box,.fail-box{border-radius:20px;padding:18px 20px;font-size:18px;border:1px solid}.success-box{background:rgba(22,163,74,.18);border-color:#166534}.fail-box{background:rgba(220,38,38,.18);border-color:#991b1b}
+    .tip{margin-top:14px;border-radius:18px;border:1px solid var(--line);background:#020617;padding:14px 16px;color:var(--muted);font-size:14px}.final-actions{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:8px}
+    .floating-score{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);color:#22c55e;font-size:30px;font-weight:800;pointer-events:none;z-index:9999;animation:floatScore .8s ease forwards;text-shadow:0 6px 20px rgba(34,197,94,.35)}
+    @keyframes floatScore{from{opacity:1;transform:translate(-50%,-50%) scale(1)}to{opacity:0;transform:translate(-50%,-120%) scale(1.5)}}
+    @media (max-width:1024px){.grid-top,.main-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){h1{font-size:34px}.scenario{font-size:20px;padding:22px}.qtitle{font-size:24px}.mode-grid{grid-template-columns:1fr}.toolbar{justify-content:stretch}.toolbar>*{width:100%}.input{min-width:unset;width:100%}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="grid-top">
+    <div class="card"><div class="card-inner">
+      <div class="header-row">
+        <div style="max-width:640px"><div class="badge">Онлайн-мини-симулятор</div><h1>ГДЕ АКТИВ?!</h1><p class="sub">Тренажёр по бухучёту, мемам и CFO-логике с Марией Ивановной.</p></div>
+        <div class="goal"><div class="mini">Цель месяца</div><div class="big">Не потерять актив и самообладание</div></div>
+      </div>
+      <div class="stats">
+        <div class="pill"><small>Жизни</small><b id="lives">❤️❤️❤️</b></div>
+        <div class="pill"><small>Очки</small><b id="score">0</b></div>
+        <div class="pill"><small>Весёлости</small><b id="fun">0</b></div>
+        <div class="pill"><small>Прогресс</small><b id="progressText">0%</b></div>
+      </div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="mode-grid">
+        <button id="modeLife" class="btn primary">❤️ Это-жизнь, детка</button>
+        <button id="modeBasic" class="btn">📘 1С-режим</button>
+        <button id="modeMeme" class="btn">😄 Мем</button>
+        <button id="modeCfo" class="btn">📊 CFO-режим</button>
+      </div>
+      <div class="toolbar">
+        <input id="playerName" class="input" placeholder="Имя игрока" value="Игрок">
+        <button id="soundBtn" class="btn">🔊 Звук вкл</button>
+        <button id="saveBtn" class="btn">💾 Сохранить счёт</button>
+      </div>
+    </div></div>
+
+    <div class="card photo-card">
+      <div class="photo-label">Мария Ивановна</div>
+      <div class="maria-box">
+        <div id="maria" class="maria idle">
+          <div class="head"></div><div class="hair-top"></div><div class="hair-l"></div><div class="hair-r"></div><div class="fringe"></div>
+          <div class="glass l"></div><div class="glass r"></div><div class="bridge"></div><div class="eye l"></div><div class="eye r"></div><div class="mouth"></div>
+          <div class="body"></div><div class="shirt"></div><div class="arm l"></div><div class="arm r"></div><div class="cup"></div>
+        </div>
+        <div class="avatar-copy">Мария Ивановна: офисный реализм — слегка уставший взгляд, кофе в руке и опыт всех кризисов.</div>
+        <div id="speech" class="speech">Ну давай… удиви меня.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="gameArea" class="main-grid">
+    <div class="card question-card"><div class="card-inner">
+      <div class="headrow"><div id="level" class="level">Это-жизнь, детка</div><div id="counter" class="counter">Вопрос 1 из 1</div></div>
+      <div id="scenario" class="scenario"></div>
+      <div class="qwrap"><div id="question" class="qtitle"></div><div id="options" class="options"></div></div>
+      <div id="result" class="result">
+        <div id="resultTitle" class="title"></div>
+        <div id="resultText" class="text"></div>
+        <div id="resultFlavor" class="flavor"></div>
+        <div class="actions"><button id="nextBtn" class="btn primary">Дальше</button></div>
+      </div>
+    </div></div>
+
+    <div class="side-stack">
+      <div class="card"><div class="card-inner"><div class="list-title">Мария Ивановна</div><p class="sub" style="font-size:15px;margin-top:10px">Настроение бухгалтера зависит от двух вещей: сходится ли баланс и где актив. И третье — почему он опять не там.</p><p id="statusText" class="sub" style="font-size:14px;margin-top:12px">Статус: ещё верит в людей</p></div></div>
+      <div class="card"><div class="card-inner"><div class="list-title">Лента событий</div><div id="feed" class="feed" style="margin-top:14px"></div><div id="bonus" class="bonus" style="display:none"></div></div></div>
+      <div class="card"><div class="card-inner"><div class="list-title">👑 Рейтинг игроков</div><div id="leaderboard" style="display:grid;gap:10px;margin-top:14px"></div></div></div>
+    </div>
+  </div>
+
+  <div id="finalArea" class="final" style="display:none;margin-top:20px">
+    <div class="card"><div class="card-inner">
+      <div id="finalTitle" style="display:flex;align-items:center;gap:10px;font-size:34px;font-weight:800;color:#fff"></div>
+      <div id="finalBox" style="margin-top:16px"></div>
+      <div id="finalStats" class="stats" style="margin-top:18px"></div>
+      <div class="final-actions"><button id="restartBtn" class="btn primary">↻ Ещё раз</button><button id="startOverBtn" class="btn">Начать заново</button></div>
+    </div></div>
+  </div>
+</div>
+
+<script>
+const LIFE_QUESTIONS=[{id:1001,level:"Это-жизнь, детка",scenario:"Получил зарплату на карту и сразу почувствовал себя финансово бессмертным. На 11 минут.",question:"Что в дебете?",options:["Деньги на карте","Работодатель","Моральная поддержка"],answer:0,explanation:"Дебет — там, где стало больше. Денег на карте стало больше.",success:"Мария Ивановна довольно кивает: зарплата пришла, жизнь на секунду наладилась.",fail:"Мария Ивановна кашлянула так, будто ты решил дебетовать воздух."},{id:1002,level:"Это-жизнь, детка",scenario:"Купил кофе и булочку по дороге на работу.",question:"Что ушло в кредит?",options:["Деньги","Бодрость","Смысл понедельника"],answer:0,explanation:"Кредит — откуда ресурс ушёл. Здесь ушли деньги.",success:"Мария Ивановна смотрит одобрительно. Кофе — актив настроения, но деньги уже ушли.",fail:"Мария Ивановна драматично вздохнула. Бодрость может прийти, но кредитуются деньги."}];
+const BASIC_QUESTIONS=[{id:1,level:"1С-режим",scenario:"Получили оплату от покупателя на расчётный счёт.",question:"Какая проводка ближе всего к реальной логике 1С?",options:["Дт 51 Кт 62","Дт 62 Кт 51","Дт 41 Кт 60"],answer:0,explanation:"Деньги пришли на расчётный счёт — увеличивается 51, закрывается долг покупателя по 62.",success:"Мария Ивановна одобрительно поправила чёлку. Деньги любят, когда их отражают правильно.",fail:"Мария Ивановна кашлянула так, будто 62 счёт лично её оскорбил."},{id:2,level:"1С-режим",scenario:"Поступил товар от поставщика, оплаты пока не было.",question:"Какая проводка?",options:["Дт 41 Кт 60","Дт 60 Кт 41","Дт 51 Кт 62"],answer:0,explanation:"Товар появляется на складе — 41, возникает долг поставщику — 60.",success:"Склад доволен. Поставщик тоже, хотя пока только морально.",fail:"Мария Ивановна смотрит на монитор так, будто товар сейчас сам уйдёт обратно."}];
+const MEME_QUESTIONS=[{id:16,level:"Мем",scenario:"Директор купил лампу-утку для переговорки и сказал: «Это стратегический актив».",question:"Какой вопрос самый бухгалтерский?",options:["Где экономическая польза?","Где батарейки?","Где инвесткомитет по уточкам?"],answer:0,explanation:"В учёте важен не только объект, но и смысл его использования в бизнесе.",success:"Мария Ивановна усмехнулась. Это тревожный знак для директора.",fail:"Мария Ивановна кашляет так, будто лампа-утка попала в учётную политику."},{id:17,level:"Мем",scenario:"На корпоративе торт исчез быстрее, чем его успели списать.",question:"Какой вопрос звучит громче всего?",options:["Где актив?!","Где свечи?!","Где отдел маркетинга?!"],answer:0,explanation:"Если имущества нет, учёт начинает нервничать. Даже если это был торт.",success:"Мария Ивановна аплодирует. Но подозрительно смотрит на коллег.",fail:"Кашель с кремовым послевкусием."}];
+const CFO_QUESTIONS=[{id:21,level:"CFO",scenario:"Выручка выросла на 20%, но cash-flow от операционной деятельности упал.",question:"Что это чаще всего означает?",options:["Прибыль не равна деньгам, возможно рост дебиторки или запасов","EBITDA автоматически ошибочна","Деньги просто спрятались"],answer:0,explanation:"Рост выручки не гарантирует рост денег. Их могут съесть дебиторка, запасы и другие факторы оборотного капитала.",success:"Мария Ивановна кивает так, будто сейчас начнётся совещание на взрослом уровне.",fail:"Кашель уровня инвесткомитета. Деньги не обязаны следовать за выручкой строем."},{id:22,level:"CFO",scenario:"Компания показывает хорошую EBITDA, но постоянно просит краткосрочные займы на операционку.",question:"Самый логичный вывод?",options:["Есть проблема с cash-flow / оборотным капиталом","EBITDA = деньги в банке","Всё отлично, можно не смотреть дальше"],answer:0,explanation:"EBITDA не равна денежному потоку. Возможно, компания зависла в дебиторке, запасах или графике платежей.",success:"Мария Ивановна аплодирует. Очень тихо. Но это аплодисменты.",fail:"Мария Ивановна кашляет как человек, которого пытаются убедить, что EBITDA платит аренду."}];
+const REWARDS=["+1 печенька к отчётности","+5 к харизме главбуха","Мария Ивановна нашла степлер, который искали с прошлого квартала","+10 к бухгалтерской ауре","Кофе в кружке внезапно стал вкуснее","В Excel ничего не съехало. Это чудо"];
+const successPhrases=["Неплохо.","Вот это уже бухгалтерия.","Жить можно."], errorPhrases=["Интересно… и кто это потом будет исправлять?..","Я это в отчёте не подпишу.","Попробуем ещё раз… аккуратно."], idlePhrases=["Ну давай… удиви меня.","Баланс пока жив…","Только без творческого учёта, пожалуйста."];
+let mode="life", step=0, lives=3, score=0, fun=0, answered=false, selected=null, soundOn=true, history=["Мария Ивановна уже проверяет, где актив."], leaderboard=[];
+const $=id=>document.getElementById(id), pick=arr=>arr[Math.floor(Math.random()*arr.length)];
+function getQuestions(){return mode==="life"?LIFE_QUESTIONS:mode==="normal"?BASIC_QUESTIONS:mode==="meme"?MEME_QUESTIONS:CFO_QUESTIONS}
+function getCurrent(){return getQuestions()[step]||null}
+function modeLabel(v){return v==="life"?"Это-жизнь, детка":v==="normal"?"1С-режим":v==="meme"?"Мем":"CFO-режим"}
+function escapeHtml(str){return String(str).replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]))}
+function updateModeButtons(){$("modeLife").className="btn"+(mode==="life"?" primary":"");$("modeBasic").className="btn"+(mode==="normal"?" primary":"");$("modeMeme").className="btn"+(mode==="meme"?" meme":"");$("modeCfo").className="btn"+(mode==="cfo"?" cfo":"")}
+function updateStats(){const qs=getQuestions();const progress=Math.min(Math.round((step/Math.max(qs.length,1))*100),100);$("lives").textContent="❤️".repeat(Math.max(lives,0))||"0";$("score").textContent=score;$("fun").textContent=fun;$("progressText").textContent=progress+"%";$("progressBar").style.width=progress+"%";$("statusText").textContent="Статус: "+(lives>2?"ещё верит в людей":lives>1?"подозрительно молчит":"шепчет: «где актив?..»");$("soundBtn").textContent=(soundOn?"🔊 Звук вкл":"🔇 Звук выкл");updateModeButtons()}
+function setSpeech(text){$("speech").textContent=text||"Ну давай… удиви меня."}
+function setMaria(state){const maria=$("maria");maria.className="maria "+state;if(state!=="faint"){clearTimeout(setMaria._t);setMaria._t=setTimeout(()=>{maria.className="maria idle"},state==="idle"?0:900)}}
+function renderFeed(){const feed=$("feed");feed.innerHTML="";[...history].reverse().forEach(item=>{const div=document.createElement("div");div.className="feed-item";div.textContent=item;feed.appendChild(div)});const last=history[history.length-1]||"";$("bonus").style.display=last.startsWith("✅")?"block":"none";if(last.startsWith("✅")) $("bonus").textContent="Бонус месяца: "+last.replace("✅ ","")}
+function renderLeaderboard(){const root=$("leaderboard");root.innerHTML="";if(!leaderboard.length){const div=document.createElement("div");div.className="rank-item";div.textContent="Пока рейтинг пуст. Мария Ивановна ждёт первого героя.";root.appendChild(div);return} leaderboard.forEach((row,i)=>{const div=document.createElement("div");div.className="rank-item";div.innerHTML=`<div><b>#${i+1} ${escapeHtml(row.name)}</b></div><div class="muted">Очки: ${row.score} · Весёлости: ${row.fun} · Режим: ${row.mode} · ${row.date}</div>`;root.appendChild(div)})}
+function renderQuestion(){const qs=getQuestions(), q=getCurrent();$("finalArea").style.display="none";$("gameArea").style.display="grid";if(!q){renderFinal();return}$("level").textContent=q.level;$("counter").textContent=`Вопрос ${step+1} из ${qs.length}`;$("scenario").textContent=q.scenario;$("question").textContent=q.question;const options=$("options");options.innerHTML="";q.options.forEach((opt,index)=>{const btn=document.createElement("button");btn.className="option";btn.innerHTML=`<div class="opt-row"><div class="letter">${String.fromCharCode(1040+index)}</div><div>${escapeHtml(opt)}</div></div>`;btn.onclick=()=>handleAnswer(index);options.appendChild(btn)});$("result").className="result";$("resultTitle").textContent="";$("resultText").textContent="";$("resultFlavor").textContent="";answered=false;selected=null;updateStats();renderFeed();renderLeaderboard()}
+function showFloatingScore(){const div=document.createElement("div");div.className="floating-score";div.textContent="+10";document.body.appendChild(div);setTimeout(()=>div.remove(),820)}
+function triggerShake(){document.body.animate([{transform:'translateX(0px)'},{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'translateX(0px)'}],{duration:280})}
+function audioCtx(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC) return null; if(!audioCtx.c) audioCtx.c=new AC(); return audioCtx.c}
+function beep(f=440,d=.12,t="sine",g=.02){if(!soundOn) return; const c=audioCtx(); if(!c) return; const o=c.createOscillator(), a=c.createGain(); o.type=t; o.frequency.value=f; a.gain.value=g; o.connect(a); a.connect(c.destination); o.start(); a.gain.exponentialRampToValueAtTime(.0001,c.currentTime+d); o.stop(c.currentTime+d)}
+function playApplause(){beep(520,.08,"triangle",.03);setTimeout(()=>beep(700,.08,"triangle",.03),90);setTimeout(()=>beep(860,.12,"triangle",.03),180)}
+function playCough(){beep(180,.08,"sawtooth",.025);setTimeout(()=>beep(140,.1,"sawtooth",.025),90)}
+function sayWhereActive(){if(!soundOn||!window.speechSynthesis) return; const u=new SpeechSynthesisUtterance("Где актив?!");u.lang="ru-RU";u.rate=1.02;u.pitch=.9;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}
+function saveState(){localStorage.setItem("gde_aktiv_http_v1",JSON.stringify({mode,step,lives,score,fun,soundOn,history,playerName:$("playerName").value||"Игрок"}))}
+function saveLeaderboard(){const row={name:$("playerName").value.trim()||"Игрок",score,fun,mode:modeLabel(mode),date:new Date().toLocaleDateString("ru-RU")};leaderboard=[...leaderboard,row].sort((a,b)=>b.score-a.score||b.fun-a.fun).slice(0,10);localStorage.setItem("gde_aktiv_http_leaderboard_v1",JSON.stringify(leaderboard))}
+function handleAnswer(index){const q=getCurrent(); if(!q||answered) return; answered=true; selected=index; [...document.querySelectorAll(".option")].forEach((el,i)=>{if(i===q.answer) el.classList.add("correct"); if(i===index&&i!==q.answer) el.classList.add("wrong"); el.disabled=true}); const good=index===q.answer; const result=$("result"); result.className="result show "+(good?"good":"bad");
+  if(good){const reward=REWARDS[(step+score+fun)%REWARDS.length]; score+=10; fun+=1; history.push("✅ "+reward); setSpeech(pick(successPhrases)); setMaria("success"); showFloatingScore(); playApplause(); setTimeout(()=>{setSpeech(pick(idlePhrases)); setMaria("idle")},900); $("resultTitle").textContent="Верно"; $("resultText").textContent=q.explanation; $("resultFlavor").textContent=q.success;}
+  else {lives-=1; const phrase=pick(errorPhrases); history.push("💔 Минус 1 жизнь у бухгалтера"); history.push(phrase); setSpeech(phrase); setMaria("error"); triggerShake(); playCough(); setTimeout(()=>setMaria(lives<=0?"faint":"alert"),350); setTimeout(()=>{if(lives>0){setSpeech(pick(idlePhrases)); setMaria("idle")}},1200); if(mode==="meme"||lives<=0) setTimeout(sayWhereActive,180); $("resultTitle").textContent="Мимо"; $("resultText").textContent=q.explanation; $("resultFlavor").textContent=q.fail;}
+  saveState(); updateStats(); renderFeed();
+}
+function renderFinal(){$("gameArea").style.display="none";$("finalArea").style.display="block";const success=lives>0;$("finalTitle").innerHTML=success?`🏆 <span>Месяц закрыт</span>`:`💀 <span>Баланс не сошёлся</span>`; if(success){$("finalBox").innerHTML=`<div class="success-box">Отличная работа. Ты уже не путаешь деньги и прибыль — это редкий навык.</div>`}else{$("finalBox").innerHTML=`<div class="fail-box">Мария Ивановна не выдержала. Но ты уже понял больше, чем 90% новичков.</div><div class="tip">Совет: смотри на деньги отдельно от прибыли. Это спасает бизнес.</div>`} $("finalStats").innerHTML=`<div class="pill"><small>Очки</small><b>${score}</b></div><div class="pill"><small>Весёлости</small><b>${fun}</b></div><div class="pill"><small>Жизни</small><b>${Math.max(lives,0)}</b></div><div class="pill"><small>Режим</small><b>${escapeHtml(modeLabel(mode))}</b></div>`; if(score>0) saveLeaderboard(); renderLeaderboard()}
+function nextQuestion(){const qs=getQuestions(); if(lives<=0) return renderFinal(); if(step+1>=qs.length){step=qs.length; return renderFinal()} step+=1; setSpeech(pick(idlePhrases)); setMaria("idle"); saveState(); renderQuestion()}
+function switchMode(nextMode){mode=nextMode; step=0; lives=3; score=0; fun=0; history=[`Режим переключён: ${modeLabel(nextMode)}. Мария Ивановна готова.`]; setSpeech(pick(idlePhrases)); setMaria("idle"); saveState(); renderQuestion()}
+function restart(){step=0; lives=3; score=0; fun=0; history=["Мария Ивановна глубоко вдохнула и снова открыла учёт."]; setSpeech(pick(idlePhrases)); setMaria("idle"); saveState(); renderQuestion()}
+function loadState(){try{const saved=JSON.parse(localStorage.getItem("gde_aktiv_http_v1")||"null"); leaderboard=JSON.parse(localStorage.getItem("gde_aktiv_http_leaderboard_v1")||"[]"); if(saved){mode=saved.mode||mode; step=typeof saved.step==="number"?saved.step:step; lives=typeof saved.lives==="number"?saved.lives:lives; score=typeof saved.score==="number"?saved.score:score; fun=typeof saved.fun==="number"?saved.fun:fun; soundOn=typeof saved.soundOn==="boolean"?saved.soundOn:soundOn; history=Array.isArray(saved.history)?saved.history:history; $("playerName").value=saved.playerName||"Игрок"}}catch(e){}}
+$("modeLife").onclick=()=>switchMode("life"); $("modeBasic").onclick=()=>switchMode("normal"); $("modeMeme").onclick=()=>switchMode("meme"); $("modeCfo").onclick=()=>switchMode("cfo"); $("soundBtn").onclick=()=>{soundOn=!soundOn; saveState(); updateStats()}; $("saveBtn").onclick=()=>{saveLeaderboard(); renderLeaderboard()}; $("nextBtn").onclick=nextQuestion; $("restartBtn").onclick=restart; $("startOverBtn").onclick=()=>switchMode("life"); $("playerName").addEventListener("change",saveState);
+(function init(){loadState(); if(!localStorage.getItem("gde_aktiv_onboarding_done")){alert("Добро пожаловать!\n\nДебет — где стало больше.\nКредит — откуда ушло.\n\nПопробуй не убить Марию Ивановну 😄"); localStorage.setItem("gde_aktiv_onboarding_done","1")} if(step>=getQuestions().length) step=0; updateStats(); renderFeed(); renderLeaderboard(); setSpeech(pick(idlePhrases)); renderQuestion()})();
+</script>
+</body>
+</html>
